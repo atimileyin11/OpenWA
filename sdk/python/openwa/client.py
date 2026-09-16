@@ -52,6 +52,8 @@ from .resources import (
 from .types import AuthValidateResponse
 
 
+import utils.transport
+import utils.session
 _LOCALHOST_HOSTS = {"localhost", "127.0.0.1", "::1"}
 
 
